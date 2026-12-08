@@ -111,7 +111,7 @@
 
 <body>
     
-    <main class="p-4 w-dvw h-[55vh] bg-bg bg-[radial-gradient(circle,var(--color-border)_2px,transparent_0px)] bg-[size:18px_18px]">
+    <main class="p-4 w-dvw h-[75vh] bg-bg bg-[radial-gradient(circle,var(--color-border)_2px,transparent_0px)] bg-[size:18px_18px]">
         
         <div class="flex justify-center items-center gap-4">
             <img 
@@ -124,13 +124,49 @@
                 <h1 class="md:text-6xl text-3xl text-shadow-xl">Bayaniat App</h1>
                 <br />
                 <h6 class="text-cancel md:text-3xl text-lg"> Your preferred place to explore your data </h6>
+                <br />
+                <a
+                    class="border text-white px-3 py-1 bg-secondary border-text-secondary rounded-md hover:cursor-pointer"
+                    href="/app"
+                >
+                    Start &rarr;
+                </a>
             </div>
         </div>
         
     </main>    
     
-    <section class="text-6xl flex justify-center mt-5">
-        Soon...
+    <section class="flex flex-col md:flex-row justify-around">
+        <div class="flex-1 pt-4">
+            <img src="/assets/images/apple-store-logo-en.svg" class="opacity-25 m-auto h-[55px]" />
+            <p class="my-3 text-center text-md">Soon...</p>
+        </div>
+        <div class="flex-1 pt-4">
+            <img src="/assets/images/android-store-logo-en.svg" class="m-auto h-[55px]" />
+            <p class="my-3 text-center text-sm"> Available for testing </p>
+            <p class="my-3 text-center text-sm">
+                Email us 
+                <a  
+                    class="underline text-secondary"
+                    href="mailto:bayaniatapp@atomicmail.com"
+                >
+                    bayaniatapp@atomicmail.com
+                </a>
+            </p>
+        </div>
+        <div class="flex-1 pt-4 pb-3">
+            <div class="flex items-center justify-around h-full flex-col" >
+                On web
+                <br />
+                <a
+                    class="border text-white px-3 text-text-primary py-1 bg-secondary border-text-secondary rounded-md hover:cursor-pointer"
+                    href="/app"
+                >
+                    Start &rarr;
+                </a>
+            </div>
+
+        </div>
     </section>
 
     <script>
